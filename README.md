@@ -1,8 +1,3 @@
-# Travel Companion — sito senza dati privati
+# Travel Companion
 
-1. Crea un repository GitHub (es. `travel-companion`) e carica **solo** i file di questa cartella.
-2. Settings → Pages → Deploy from a branch → main / (root) → Save.
-3. Apri l’URL HTTPS indicato da GitHub Pages; importa `Praga_dati_privati.json` scaricato privatamente.
-4. Sul telefono, aggiungi alla schermata Home. Consenti il GPS. Dopo il primo caricamento con rete la guida può funzionare offline; link, QR e audioguide esterni necessitano connessione o download anticipato.
-
-Non caricare `Praga_dati_privati.json` né `Praga_Travel_Companion.html` in repository pubblici. I dati importati sono memorizzati soltanto nel browser; ogni telefono deve importarli. Il sito non sincronizza Calendar automaticamente.
+Apri https://annalisazotti11.github.io/travel-companion/ : il viaggio di Praga si carica automaticamente. Nessun file da importare. Consenti il GPS e aggiungi alla schermata Home. Il sito pubblico contiene l'itinerario; i PDF originali non sono pubblicati nel repository e richiedono le autorizzazioni Google Drive. Dopo il primo caricamento online, la guida può funzionare offline; salvare separatamente i biglietti e gli audio. Le modifiche a Calendar non si sincronizzano automaticamente. Le spese e le tappe completate sono locali al dispositivo.
